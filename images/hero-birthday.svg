@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 650">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5f7"/><stop offset="1" stop-color="#ffe4eb"/></linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff99b6"/><stop offset="1" stop-color="#ed4d79"/></linearGradient>
+    <linearGradient id="cake" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff9f4"/><stop offset="1" stop-color="#ffc7d1"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0ad"/><stop offset=".5" stop-color="#d7a33d"/><stop offset="1" stop-color="#fff1ba"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="15" stdDeviation="14" flood-color="#9b344f" flood-opacity=".18"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <circle cx="380" cy="323" r="276" fill="url(#bg)"/>
+  <circle cx="380" cy="323" r="245" fill="none" stroke="#e8b96c" stroke-opacity=".42" stroke-width="2" stroke-dasharray="2 14"/>
+  <g opacity=".8" fill="#fff">
+    <circle cx="101" cy="211" r="38"/><circle cx="662" cy="330" r="42"/><circle cx="132" cy="465" r="23"/><circle cx="572" cy="123" r="22"/>
+  </g>
+  <!-- floating party balloons -->
+  <g stroke-linecap="round">
+    <path d="M106 189c-4 71 25 123 68 182" fill="none" stroke="#c67a81" stroke-width="2"/><path d="M175 167c15 69 22 116 24 174" fill="none" stroke="#b08b64" stroke-width="2"/><path d="M630 204c-12 57-30 103-78 156" fill="none" stroke="#b35d75" stroke-width="2"/><path d="M687 238c-29 59-66 95-112 137" fill="none" stroke="#b08b64" stroke-width="2"/>
+    <ellipse cx="105" cy="139" rx="36" ry="47" fill="#f47d9b"/><path d="M105 185l-8 10 8 6 8-6z" fill="#d85d7c"/><ellipse cx="175" cy="120" rx="32" ry="42" fill="#f3c976"/><path d="M175 161l-7 9 7 6 7-6z" fill="#d2a452"/><ellipse cx="630" cy="154" rx="36" ry="46" fill="#e87696"/><path d="M630 199l-8 10 8 6 8-6z" fill="#cc5877"/><ellipse cx="687" cy="189" rx="31" ry="40" fill="#f4c674"/><path d="M687 228l-7 8 7 6 7-6z" fill="#d2a452"/>
+    <path d="M94 123q10-22 20 0" fill="none" stroke="#ffc3d2" stroke-width="4"/><path d="M620 139q10-22 20 0" fill="none" stroke="#ffc3d2" stroke-width="4"/>
+  </g>
+  <!-- confetti and hearts -->
+  <g fill="#d1254b"><path d="M272 128c-11-14-34 0-14 21l14 14 14-14c20-21-3-35-14-21z"/><path d="M536 260c-8-10-24 0-10 15l10 10 10-10c14-15-2-25-10-15z"/><path d="M250 394c-8-10-24 0-10 15l10 10 10-10c14-15-2-25-10-15z"/></g>
+  <g fill="#e9b558"><path d="M275 218l7 12 13 3-10 9 2 13-12-6-11 6 2-13-10-9 14-3z"/><path d="M516 110l5 10 11 2-8 8 2 11-10-5-10 5 2-11-8-8 11-2z"/><circle cx="222" cy="286" r="4"/><circle cx="557" cy="402" r="4"/></g>
+  <!-- cake plate and tiers -->
+  <g filter="url(#shadow)">
+    <ellipse cx="380" cy="532" rx="183" ry="28" fill="#df9ca9" opacity=".44"/>
+    <ellipse cx="380" cy="514" rx="178" ry="24" fill="#fff5e8" stroke="#d6aa64" stroke-width="4"/>
+    <path d="M249 418q0-22 24-22h214q24 0 24 22v83q0 17-19 17H268q-19 0-19-17z" fill="url(#cake)" stroke="#e9a5af" stroke-width="3"/>
+    <path d="M249 422q20 14 39 0t39 0 39 0 39 0 39 0 39 0 43 0v22q-20-8-39 3t-39 0-39 0-39 0-39 0-39 0-43-1z" fill="#fff8ef"/>
+    <path d="M287 340q0-18 20-18h146q20 0 20 18v78q0 16-16 16H303q-16 0-16-16z" fill="#fff0ed" stroke="#e8a4ad" stroke-width="3"/>
+    <path d="M287 345q17 11 33 0t33 0 33 0 33 0 34 0v20q-18-7-34 2t-33 0-33 0-33 0-33 0z" fill="#fffdf5"/>
+    <text x="380" y="397" text-anchor="middle" fill="#be3153" font-family="Georgia,serif" font-size="49" font-weight="bold">17</text>
+    <path d="M275 475q14-14 28 0t28 0 28 0 28 0 28 0 28 0 28 0 28 0 28 0" fill="none" stroke="#d95c78" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <!-- candles -->
+  <g stroke-linecap="round">
+    <path d="M322 307v34M349 299v42M376 296v45M403 299v42M430 307v34" stroke="#fffdf0" stroke-width="9"/><path d="M322 307v34M349 299v42M376 296v45M403 299v42M430 307v34" stroke="#f1a4b6" stroke-width="2" stroke-dasharray="3 6"/>
+    <g fill="#ffc748"><path d="M322 288c-12 14-5 22 0 22s12-8 0-22z"/><path d="M349 280c-12 14-5 22 0 22s12-8 0-22z"/><path d="M376 277c-12 14-5 22 0 22s12-8 0-22z"/><path d="M403 280c-12 14-5 22 0 22s12-8 0-22z"/><path d="M430 288c-12 14-5 22 0 22s12-8 0-22z"/></g>
+    <g fill="#ff8c4b"><path d="M322 295c-5 7-2 11 0 11s5-4 0-11z"/><path d="M349 287c-5 7-2 11 0 11s5-4 0-11z"/><path d="M376 284c-5 7-2 11 0 11s5-4 0-11z"/><path d="M403 287c-5 7-2 11 0 11s5-4 0-11z"/><path d="M430 295c-5 7-2 11 0 11s5-4 0-11z"/></g>
+  </g>
+  <!-- gift -->
+  <g filter="url(#shadow)"><path d="M100 443h120v92H100z" fill="#e94e75"/><path d="M90 428h140v27H90z" fill="#f2859f"/><path d="M149 428v107h22V428z" fill="url(#gold)"/><path d="M160 429c-42-7-47-41-24-40 19 1 25 21 24 40zm0 0c42-7 47-41 24-40-19 1-25 21-24 40z" fill="none" stroke="#d8a33f" stroke-width="9" stroke-linecap="round"/></g>
+  <!-- rose sprig -->
+  <g transform="translate(535 435) rotate(-9)" stroke-linecap="round"><path d="M0 91c28-40 46-73 40-123" fill="none" stroke="#54744f" stroke-width="7"/><path d="M8 62c-30-25-45-8-31 6 11 11 25 9 31-6zm22-39c30-26 45-9 30 5-11 11-25 10-30-5z" fill="#7e9b6b"/><g fill="#d74668" stroke="#c12c50" stroke-width="2"><circle cx="30" cy="-43" r="23"/><circle cx="30" cy="-43" r="13" fill="#f2869f"/><path d="M30-53c10 2 11 13 2 17-9 4-16-4-10-12 2-3 5-4 8-5z" fill="#ffb0be"/></g></g>
+  <g fill="#fff4df"><circle cx="300" cy="260" r="5"/><circle cx="471" cy="231" r="4"/><circle cx="581" cy="311" r="5"/><circle cx="196" cy="335" r="4"/></g>
+</svg>

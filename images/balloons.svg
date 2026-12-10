@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430">
+  <defs><linearGradient id="balloonPink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffbed2"/><stop offset="1" stop-color="#eb5684"/></linearGradient><linearGradient id="balloonRed" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff9aa8"/><stop offset="1" stop-color="#c1121f"/></linearGradient><linearGradient id="balloonGold"><stop stop-color="#ffecb1"/><stop offset="1" stop-color="#dfa842"/></linearGradient></defs>
+  <ellipse cx="360" cy="390" rx="272" ry="26" fill="#f5dae2" opacity=".7"/>
+  <g stroke-linecap="round" fill="none" stroke="#a46570" stroke-width="2.5">
+    <path d="M112 146c-10 92 57 141 81 220"/><path d="M206 94c8 112 24 180 38 272"/><path d="M302 69c-9 132 11 198 14 300"/><path d="M403 86c14 109 11 185 7 283"/><path d="M504 112c-5 105-29 178-45 258"/><path d="M601 166c-22 82-57 137-88 207"/><path d="M157 232c28 55 66 91 111 143"/>
+  </g>
+  <g>
+    <g transform="translate(112 119)"><ellipse rx="44" ry="58" fill="url(#balloonPink)"/><path d="M0 57l-10 14 10 7 10-7z" fill="#d34f75"/><ellipse cx="-14" cy="-18" rx="8" ry="17" fill="#fff" opacity=".22"/></g>
+    <g transform="translate(206 76)"><ellipse rx="39" ry="51" fill="url(#balloonGold)"/><path d="M0 50l-9 12 9 7 9-7z" fill="#d09c3a"/><ellipse cx="-12" cy="-16" rx="7" ry="14" fill="#fff" opacity=".3"/></g>
+    <g transform="translate(302 53)"><ellipse rx="46" ry="62" fill="url(#balloonRed)"/><path d="M0 61l-10 14 10 7 10-7z" fill="#b31f3d"/><ellipse cx="-15" cy="-20" rx="8" ry="18" fill="#fff" opacity=".24"/></g>
+    <g transform="translate(403 68)"><ellipse rx="42" ry="56" fill="#ff9fbc"/><path d="M0 55l-9 13 9 7 9-7z" fill="#d45b7b"/><ellipse cx="-14" cy="-18" rx="7" ry="15" fill="#fff" opacity=".27"/></g>
+    <g transform="translate(504 94)"><ellipse rx="40" ry="53" fill="url(#balloonGold)"/><path d="M0 52l-9 13 9 7 9-7z" fill="#d09c3a"/><ellipse cx="-12" cy="-18" rx="7" ry="15" fill="#fff" opacity=".28"/></g>
+    <g transform="translate(601 148)"><ellipse rx="44" ry="57" fill="#f06f92"/><path d="M0 56l-10 13 10 7 10-7z" fill="#d34f75"/><ellipse cx="-14" cy="-18" rx="8" ry="16" fill="#fff" opacity=".24"/></g>
+    <g transform="translate(157 216) scale(.68)"><ellipse rx="45" ry="58" fill="#f5a5bd"/><path d="M0 57l-10 14 10 7 10-7z" fill="#d34f75"/></g>
+  </g>
+  <g fill="#d72b53"><path d="M367 184c-10-13-30 0-12 19l12 12 12-12c18-19-2-32-12-19z"/><path d="M555 276c-8-10-23 0-9 14l9 9 9-9c14-14-1-24-9-14z"/></g>
+  <g fill="#e1b15d"><path d="M87 276l5 11 12 2-9 8 2 12-10-6-10 6 2-12-9-8 12-2z"/><path d="M448 254l4 9 10 2-7 7 2 10-9-5-9 5 2-10-7-7 10-2z"/><path d="M262 311l4 8 9 1-7 6 2 9-8-4-8 4 2-9-7-6 9-1z"/></g>
+  <text x="360" y="387" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#a94b63" letter-spacing="3">SEVENTEEN &amp; SPARKLING</text>
+</svg>

@@ -1,0 +1,10 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.log
+
+# dependencies (not used by this static site)
+node_modules/
+
+# anything not part of the deploy
+uploads/
